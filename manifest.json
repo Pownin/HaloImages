@@ -1,5 +1,5 @@
 {
-  "base": "https://cdn.jsdelivr.net/gh/<YOUR_USER>/HaloImages@main/images/",
+  "base": "https://cdn.jsdelivr.net/gh/Pownin/HaloImages@main/images/",
   "images": [
     {
       "file": "Anchor 9.png",
@@ -234,8 +234,8 @@
       "title": "Highlands"
     },
     {
-      "file": "HREACHMP_ZEALOT.png",
-      "title": "HREACHMP ZEALOT"
+      "file": "Zealot.png",
+      "title": "Zealot"
     },
     {
       "file": "Ice Fields.png",
