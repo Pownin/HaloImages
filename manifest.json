@@ -1,0 +1,409 @@
+{
+  "base": "https://cdn.jsdelivr.net/gh/<YOUR_USER>/HaloImages@main/images/",
+  "images": [
+    {
+      "file": "Anchor 9.png",
+      "title": "Anchor 9"
+    },
+    {
+      "file": "Ascension.png",
+      "title": "Ascension"
+    },
+    {
+      "file": "Assembly.png",
+      "title": "Assembly"
+    },
+    {
+      "file": "Avalanche.png",
+      "title": "Avalanche"
+    },
+    {
+      "file": "Backwash.png",
+      "title": "Backwash"
+    },
+    {
+      "file": "Battle Canyon.png",
+      "title": "Battle Canyon"
+    },
+    {
+      "file": "Battle Creek.png",
+      "title": "Battle Creek"
+    },
+    {
+      "file": "Beaver Creek.png",
+      "title": "Beaver Creek"
+    },
+    {
+      "file": "Blackout.png",
+      "title": "Blackout"
+    },
+    {
+      "file": "Bloodgulch.png",
+      "title": "Bloodgulch"
+    },
+    {
+      "file": "Boarding Action.png",
+      "title": "Boarding Action"
+    },
+    {
+      "file": "Boardwalk.png",
+      "title": "Boardwalk"
+    },
+    {
+      "file": "Boneyard.png",
+      "title": "Boneyard"
+    },
+    {
+      "file": "Breakneck.png",
+      "title": "Breakneck"
+    },
+    {
+      "file": "Breakpoint.png",
+      "title": "Breakpoint"
+    },
+    {
+      "file": "Burial Mounds.png",
+      "title": "Burial Mounds"
+    },
+    {
+      "file": "Chillout.png",
+      "title": "Chillout"
+    },
+    {
+      "file": "Chiron.png",
+      "title": "Chiron"
+    },
+    {
+      "file": "Citadel.png",
+      "title": "Citadel"
+    },
+    {
+      "file": "Coagulation.png",
+      "title": "Coagulation"
+    },
+    {
+      "file": "Cold Storage.png",
+      "title": "Cold Storage"
+    },
+    {
+      "file": "Colossus.png",
+      "title": "Colossus"
+    },
+    {
+      "file": "Condemned.png",
+      "title": "Condemned"
+    },
+    {
+      "file": "Construct.png",
+      "title": "Construct"
+    },
+    {
+      "file": "Containment.png",
+      "title": "Containment"
+    },
+    {
+      "file": "Countdown.png",
+      "title": "Countdown"
+    },
+    {
+      "file": "Damnation.png",
+      "title": "Damnation"
+    },
+    {
+      "file": "Danger Canyon.png",
+      "title": "Danger Canyon"
+    },
+    {
+      "file": "Death Island.png",
+      "title": "Death Island"
+    },
+    {
+      "file": "Derelict.png",
+      "title": "Derelict"
+    },
+    {
+      "file": "Desolation.png",
+      "title": "Desolation"
+    },
+    {
+      "file": "District.png",
+      "title": "District"
+    },
+    {
+      "file": "Edge.png",
+      "title": "Edge"
+    },
+    {
+      "file": "Elongation.png",
+      "title": "Elongation"
+    },
+    {
+      "file": "Epitaph.png",
+      "title": "Epitaph"
+    },
+    {
+      "file": "Forge World.png",
+      "title": "Forge World"
+    },
+    {
+      "file": "Foundation.png",
+      "title": "Foundation"
+    },
+    {
+      "file": "Foundry.png",
+      "title": "Foundry"
+    },
+    {
+      "file": "Gemini.png",
+      "title": "Gemini"
+    },
+    {
+      "file": "Gephyrophobia.png",
+      "title": "Gephyrophobia"
+    },
+    {
+      "file": "Ghost Town.png",
+      "title": "Ghost Town"
+    },
+    {
+      "file": "Guardian.png",
+      "title": "Guardian"
+    },
+    {
+      "file": "H2A Ascension.png",
+      "title": "H2A Ascension"
+    },
+    {
+      "file": "H2A Awash.png",
+      "title": "H2A Awash"
+    },
+    {
+      "file": "H2A Coagulation.png",
+      "title": "H2A Coagulation"
+    },
+    {
+      "file": "H2A Lockout.png",
+      "title": "H2A Lockout"
+    },
+    {
+      "file": "H2A Nebula.png",
+      "title": "H2A Nebula"
+    },
+    {
+      "file": "H2A Relic.png",
+      "title": "H2A Relic"
+    },
+    {
+      "file": "H2A Sanctuary.png",
+      "title": "H2A Sanctuary"
+    },
+    {
+      "file": "H2A Skyward.png",
+      "title": "H2A Skyward"
+    },
+    {
+      "file": "H2A Warlock.png",
+      "title": "H2A Warlock"
+    },
+    {
+      "file": "H2A Zanzibar.png",
+      "title": "H2A Zanzibar"
+    },
+    {
+      "file": "Hang Em High.png",
+      "title": "Hang Em High"
+    },
+    {
+      "file": "Headlong.png",
+      "title": "Headlong"
+    },
+    {
+      "file": "Heretic.png",
+      "title": "Heretic"
+    },
+    {
+      "file": "High Ground.png",
+      "title": "High Ground"
+    },
+    {
+      "file": "High Noon.png",
+      "title": "High Noon"
+    },
+    {
+      "file": "Highlands.png",
+      "title": "Highlands"
+    },
+    {
+      "file": "HREACHMP_ZEALOT.png",
+      "title": "HREACHMP ZEALOT"
+    },
+    {
+      "file": "Ice Fields.png",
+      "title": "Ice Fields"
+    },
+    {
+      "file": "Icebox.png",
+      "title": "Icebox"
+    },
+    {
+      "file": "Infinity.png",
+      "title": "Infinity"
+    },
+    {
+      "file": "Isolation.png",
+      "title": "Isolation"
+    },
+    {
+      "file": "Ivory Tower.png",
+      "title": "Ivory Tower"
+    },
+    {
+      "file": "Last Resort.png",
+      "title": "Last Resort"
+    },
+    {
+      "file": "Lockout.png",
+      "title": "Lockout"
+    },
+    {
+      "file": "Longest.png",
+      "title": "Longest"
+    },
+    {
+      "file": "Longshore.png",
+      "title": "Longshore"
+    },
+    {
+      "file": "Midship.png",
+      "title": "Midship"
+    },
+    {
+      "file": "Narrows.png",
+      "title": "Narrows"
+    },
+    {
+      "file": "Orbital.png",
+      "title": "Orbital"
+    },
+    {
+      "file": "Penance.png",
+      "title": "Penance"
+    },
+    {
+      "file": "Powerhouse.png",
+      "title": "Powerhouse"
+    },
+    {
+      "file": "Prisoner.png",
+      "title": "Prisoner"
+    },
+    {
+      "file": "Rat Race.png",
+      "title": "Rat Race"
+    },
+    {
+      "file": "Rats Nest.png",
+      "title": "Rats Nest"
+    },
+    {
+      "file": "Reflection.png",
+      "title": "Reflection"
+    },
+    {
+      "file": "Relic.png",
+      "title": "Relic"
+    },
+    {
+      "file": "Ridgeline.png",
+      "title": "Ridgeline"
+    },
+    {
+      "file": "Sanctuary.png",
+      "title": "Sanctuary"
+    },
+    {
+      "file": "Sandbox.png",
+      "title": "Sandbox"
+    },
+    {
+      "file": "Sandtrap.png",
+      "title": "Sandtrap"
+    },
+    {
+      "file": "Sidewinder.png",
+      "title": "Sidewinder"
+    },
+    {
+      "file": "Snowbound.png",
+      "title": "Snowbound"
+    },
+    {
+      "file": "Solitary.png",
+      "title": "Solitary"
+    },
+    {
+      "file": "Spire.png",
+      "title": "Spire"
+    },
+    {
+      "file": "Standoff.png",
+      "title": "Standoff"
+    },
+    {
+      "file": "Swordbase.png",
+      "title": "Swordbase"
+    },
+    {
+      "file": "Tempest.png",
+      "title": "Tempest"
+    },
+    {
+      "file": "Terminal.png",
+      "title": "Terminal"
+    },
+    {
+      "file": "The Pit.png",
+      "title": "The Pit"
+    },
+    {
+      "file": "Timberland.png",
+      "title": "Timberland"
+    },
+    {
+      "file": "Tombstone.png",
+      "title": "Tombstone"
+    },
+    {
+      "file": "Turf.png",
+      "title": "Turf"
+    },
+    {
+      "file": "Uplift.png",
+      "title": "Uplift"
+    },
+    {
+      "file": "Valhalla.png",
+      "title": "Valhalla"
+    },
+    {
+      "file": "Warlock.png",
+      "title": "Warlock"
+    },
+    {
+      "file": "Waterfall.png",
+      "title": "Waterfall"
+    },
+    {
+      "file": "Waterworks.png",
+      "title": "Waterworks"
+    },
+    {
+      "file": "Wizard.png",
+      "title": "Wizard"
+    },
+    {
+      "file": "Zanzibar.png",
+      "title": "Zanzibar"
+    }
+  ]
+}
