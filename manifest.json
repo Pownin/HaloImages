@@ -1,5 +1,5 @@
 {
-  "base": "https://cdn.jsdelivr.net/gh/Pownin/HaloImages@main/images/",
+  "base": "https://cdn.jsdelivr.net/gh/<YOUR_USER>/HaloImages@main/images/",
   "images": [
     {
       "file": "Anchor 9.png",
@@ -28,6 +28,10 @@
     {
       "file": "Battle Creek.png",
       "title": "Battle Creek"
+    },
+    {
+      "file": "Beachhead.png",
+      "title": "Beachhead"
     },
     {
       "file": "Beaver Creek.png",
@@ -102,8 +106,16 @@
       "title": "Containment"
     },
     {
+      "file": "Corvette.png",
+      "title": "Corvette"
+    },
+    {
       "file": "Countdown.png",
       "title": "Countdown"
+    },
+    {
+      "file": "Courtyard.png",
+      "title": "Courtyard"
     },
     {
       "file": "Damnation.png",
@@ -164,6 +176,10 @@
     {
       "file": "Ghost Town.png",
       "title": "Ghost Town"
+    },
+    {
+      "file": "Glacier.png",
+      "title": "Glacier"
     },
     {
       "file": "Guardian.png",
@@ -234,8 +250,8 @@
       "title": "Highlands"
     },
     {
-      "file": "Zealot.png",
-      "title": "Zealot"
+      "file": "Holdout.png",
+      "title": "Holdout"
     },
     {
       "file": "Ice Fields.png",
@@ -248,6 +264,10 @@
     {
       "file": "Infinity.png",
       "title": "Infinity"
+    },
+    {
+      "file": "Installation 04.png",
+      "title": "Installation 04"
     },
     {
       "file": "Isolation.png",
@@ -284,6 +304,14 @@
     {
       "file": "Orbital.png",
       "title": "Orbital"
+    },
+    {
+      "file": "Outpost.png",
+      "title": "Outpost"
+    },
+    {
+      "file": "Overlook.png",
+      "title": "Overlook"
     },
     {
       "file": "Penance.png",
@@ -378,6 +406,10 @@
       "title": "Turf"
     },
     {
+      "file": "Unearthed.png",
+      "title": "Unearthed"
+    },
+    {
       "file": "Uplift.png",
       "title": "Uplift"
     },
@@ -394,6 +426,10 @@
       "title": "Waterfall"
     },
     {
+      "file": "Waterfront.png",
+      "title": "Waterfront"
+    },
+    {
       "file": "Waterworks.png",
       "title": "Waterworks"
     },
@@ -404,6 +440,10 @@
     {
       "file": "Zanzibar.png",
       "title": "Zanzibar"
+    },
+    {
+      "file": "Zealot.png",
+      "title": "Zealot"
     }
   ]
 }
